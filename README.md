@@ -9,7 +9,7 @@ El trabajo aborda la detección automática de crisis epilépticas a partir de s
 
 Se entrenaron y compararon modelos de Regresión Logística, K-Nearest Neighbors y Support Vector Machine (lineal y no lineal). El SVM con kernel RBF obtuvo el mejor desempeño, alcanzando aproximadamente 98% de accuracy y alto recall en la clase positiva. Finalmente, se concluye que este modelo es el más adecuado para una detección rápida y confiable en contextos clínicos.
 
-## Tareas realizadas:
+## Tareas realizadas
 - Identificación de problemática y objetivos del proyecto.
 - Obtención, exploración y pre-procesamiento de fuentes datos.
 - Selección, entrenamiento, evaluación y ajuste de algoritmos de Machine Learning adecuados al problema.
